@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "org.cdaministry.app",
+      "sha256_cert_fingerprints": [
+        "32:9A:67:35:A2:69:DB:9C:F5:98:06:BD:0E:97:4B:99:29:47:B1:D8:1B:09:23:BE:29:F6:A1:C2:3D:0A:7A:6C",
+        "24:BF:7F:8A:90:45:D9:89:78:07:93:AD:29:8E:F8:FC:97:5F:A5:5D:BD:2F:41:62:B2:39:7B:1A:AE:89:07:A0"
+      ]
+    }
+  }
+]
