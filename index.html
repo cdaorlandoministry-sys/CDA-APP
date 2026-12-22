@@ -277,6 +277,7 @@ h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.02em}
         <img class="hero-logo" src="icons/logo-oro.png" alt=""><p class="eyebrow on-brand" id="hello">Bienvenido a casa</p>
         <h1>Transformados en las manos del Alfarero</h1>
         <p>Una familia que crece en la Palabra, la oración y el servicio. Te esperamos este domingo.</p>
+        <figure class="hero-pastores"><img src="fotos/pastores-juntos.webp" alt="Obispo Octavio Guillén y Pastora Andrea Orellana" width="900" height="858"><figcaption>Obispo Octavio Guillén y Pastora Andrea Orellana</figcaption></figure>
         <div class="next" aria-live="polite">
           <span id="heroLive" hidden class="livepill">En vivo ahora</span>
           <span class="eyebrow on-brand" id="nextLabel">Próxima reunión</span>
@@ -1202,6 +1203,10 @@ body::before{background:var(--az-900)}
 .tabbar button[aria-current="page"] svg{stroke:var(--oro-claro);fill:rgba(214,168,66,.25)}
 .motto{color:var(--az-800)}
 input:focus,textarea:focus,select:focus{outline:2px solid var(--az-600);outline-offset:1px}
+.hero-pastores{margin:4px -16px -34px;position:relative;text-align:center}
+.hero-pastores img{display:block;width:100%;height:auto;-webkit-mask:linear-gradient(#000 80%,transparent);mask:linear-gradient(#000 80%,transparent);filter:drop-shadow(0 0 28px rgba(255,220,140,.25))}
+.hero-pastores figcaption{position:absolute;left:0;right:0;bottom:44px;font-family:var(--display);font-weight:700;font-size:.85rem;color:var(--oro-claro);text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.hero .next{position:relative;z-index:2}
 </style>
 </body>
 </html>
