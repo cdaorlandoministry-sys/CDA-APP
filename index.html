@@ -735,7 +735,7 @@ h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.02em}
       <button data-go="perfil"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Perfil</button>
     </div>
   </nav>
-<button class="fab" type="button" id="fab" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>¿Preguntas?</button>
+<button class="fab" type="button" id="fab" aria-haspopup="dialog" aria-label="Alfa, asistente virtual de CDA"><span class="fab-av" aria-hidden="true">A</span><span class="fab-tx">Alfa<small>Asistente virtual</small></span></button>
 <div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheetT">
   <div class="panel">
     <h2 id="sheetT">¿Cómo te ayudamos?</h2>
@@ -1110,7 +1110,7 @@ if(LIDERES.length){const el=document.getElementById("lideres");el.innerHTML="";L
 if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));}
 </script>
 <script>window.CDA_ASISTENTE={plataforma:"app",hoja:"https://script.google.com/macros/s/AKfycbw-zcyu8wpUvZtUj7t_XL_ZbPlL39O_3JqJW18eXIGAOZuATd5KVYjqDSXmknMXVgOpGw/exec"};</script>
-<script src="asistente.js?v=6" defer></script>
+<script src="asistente.js?v=7" defer></script>
 <style id="tema-azul-oro">
 /* ===== Tema "Azul y oro" (dic 2026): azul predominante con franjas y filos dorados ===== */
 :root{
@@ -1196,7 +1196,7 @@ body::before{background:var(--az-900)}
 .person .ph{background:var(--az-800);color:var(--oro-claro)}
 .tagpill{background:var(--az-100);color:var(--az-800)}
 .min-row small.lead{color:var(--oro-osc)}
-.fab{background:var(--oro-grad);color:#06153d;box-shadow:0 8px 22px rgba(6,21,61,.35)}
+.fab{background:radial-gradient(130% 160% at 20% 0%,#2766cc 0%,#123b94 50%,#081d52 100%)!important;color:#fff!important;border:2px solid #d6a842;padding:8px 18px 8px 8px!important;gap:10px!important;box-shadow:0 8px 24px rgba(6,21,61,.45)!important}.fab-av{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#7d5212,#e9c86e 45%,#b9852a);color:#06153d;display:grid;place-items:center;font-family:var(--display,Montserrat,system-ui,sans-serif);font-weight:900;font-size:1.05rem;flex:none}.fab-tx{display:flex;flex-direction:column;line-height:1.1;text-align:left}.fab-tx small{font-weight:500;font-size:.72rem;color:#f3d98a}
 .tabbar{background:linear-gradient(180deg,#0a2260,#06153d);border-top:0;box-shadow:0 -2px 0 #c9962e}
 .tabbar button{color:#b7c6e8}
 .tabbar button[aria-current="page"]{color:var(--oro-claro)}
