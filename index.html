@@ -277,7 +277,7 @@ h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.02em}
         <img class="hero-logo" src="icons/logo-oro.png?v=2" alt=""><p class="eyebrow on-brand" id="hello">Bienvenido a casa</p>
         <h1>Transformados en las manos del Alfarero</h1>
         <p>Una familia que crece en la Palabra, la oración y el servicio. Te esperamos este domingo.</p>
-        <figure class="hero-pastores"><img src="fotos/pastores-juntos.webp" alt="Obispo Octavio Guillén y Pastora Andrea Orellana" width="900" height="858"><figcaption>Obispo Octavio Guillén y Pastora Andrea Orellana</figcaption></figure>
+        <figure class="hero-pastores"><img src="fotos/pastores-juntos.webp" alt="Obispo Octavio Guillén y Pastora Andrea Orellana" width="900" height="858"><figcaption>Obispo Octavio Guillén<br>y Pastora Andrea Orellana</figcaption></figure>
         <div class="next" aria-live="polite">
           <span id="heroLive" hidden class="livepill">En vivo ahora</span>
           <span class="eyebrow on-brand" id="nextLabel">Próxima reunión</span>
@@ -1110,7 +1110,7 @@ if(LIDERES.length){const el=document.getElementById("lideres");el.innerHTML="";L
 if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));}
 </script>
 <script>window.CDA_ASISTENTE={plataforma:"app",hoja:"https://script.google.com/macros/s/AKfycbw-zcyu8wpUvZtUj7t_XL_ZbPlL39O_3JqJW18eXIGAOZuATd5KVYjqDSXmknMXVgOpGw/exec"};</script>
-<script src="asistente.js?v=9" defer></script>
+<script src="asistente.js?v=10" defer></script>
 <style id="tema-azul-oro">
 /* ===== Tema "Azul y oro" (dic 2026): azul predominante con franjas y filos dorados ===== */
 :root{
@@ -1205,8 +1205,16 @@ body::before{background:var(--az-900)}
 input:focus,textarea:focus,select:focus{outline:2px solid var(--az-600);outline-offset:1px}
 .hero-pastores{margin:4px -16px -34px;position:relative;text-align:center}
 .hero-pastores img{display:block;width:100%;height:auto;-webkit-mask:linear-gradient(#000 80%,transparent);mask:linear-gradient(#000 80%,transparent);filter:drop-shadow(0 0 28px rgba(255,220,140,.25))}
-.hero-pastores figcaption{position:absolute;left:0;right:0;bottom:44px;font-family:var(--display);font-weight:700;font-size:.85rem;color:var(--oro-claro);text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.hero-pastores figcaption{position:absolute;left:18px;right:auto;max-width:calc(100% - 196px);text-align:left;line-height:1.25;bottom:44px;font-family:var(--display);font-weight:700;font-size:.8rem;color:var(--oro-claro);text-shadow:0 2px 8px rgba(0,0,0,.6)}
 .hero .next{position:relative;z-index:2}
+.fab.fab-mini{left:max(16px,calc(50% - 224px))!important;right:auto!important;padding:6px!important;gap:0!important}.fab.fab-mini .fab-tx{display:none}
 </style>
+<script>
+/* El botón de Alfa no tapa la cara de los pastores: si queda encima de la foto, se hace pequeño y se pasa a la izquierda */
+(function(){var fab=document.querySelector("#fab"),img=document.querySelector(".hero-pastores img");if(!fab||!img)return;
+function chk(){fab.classList.remove("fab-mini");var f=fab.getBoundingClientRect(),i=img.getBoundingClientRect(),top=i.top+i.height*.05,bot=i.top+i.height*.62;
+if(f.bottom>top&&f.top<bot&&f.right>i.left&&f.left<i.right)fab.classList.add("fab-mini")}
+var t;function q(){cancelAnimationFrame(t);t=requestAnimationFrame(chk)}addEventListener("scroll",q,{passive:true});addEventListener("resize",q);addEventListener("load",q);setTimeout(chk,400)})();
+</script>
 </body>
 </html>
